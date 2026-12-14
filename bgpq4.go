@@ -3,32 +3,32 @@ package main
 import (
 	"bytes"
 	"log"
-"os/exec"
+	"os/exec"
 	"strings"
 )
 
 // ValidSources is the set of IRR databases bgpq4 knows about.
 var ValidSources = map[string]struct{}{
-	"AFRINIC":     {},
-	"ALTDB":       {},
-	"APNIC":       {},
-	"ARIN":        {},
+	"AFRINIC":      {},
+	"ALTDB":        {},
+	"APNIC":        {},
+	"ARIN":         {},
 	"ARIN-NONAUTH": {},
-	"BBOI":        {},
-	"BELL":        {},
-	"CANARIE":     {},
-	"IDNIC":       {},
-	"INTERNAL":    {},
-	"JPIRR":       {},
-	"LACNIC":      {},
-	"LEVEL3":      {},
-	"NTTCOM":      {},
-	"RADB":        {},
-	"REGISTROBR":  {},
-	"RIPE":        {},
+	"BBOI":         {},
+	"BELL":         {},
+	"CANARIE":      {},
+	"IDNIC":        {},
+	"INTERNAL":     {},
+	"JPIRR":        {},
+	"LACNIC":       {},
+	"LEVEL3":       {},
+	"NTTCOM":       {},
+	"RADB":         {},
+	"REGISTROBR":   {},
+	"RIPE":         {},
 	"RIPE-NONAUTH": {},
-	"RPKI":        {},
-	"TC":          {},
+	"RPKI":         {},
+	"TC":           {},
 }
 
 var vendorShorthands = map[string]string{
